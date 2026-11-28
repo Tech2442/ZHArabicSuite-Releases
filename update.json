@@ -1,8 +1,8 @@
 ﻿{
-  "version": "1.0.6",
-  "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.0.6/ZHGlobalSuite_Setup_v1.0.6.exe",
-  "sha256": "e422281c901963d89a01e0bc3fbbe142c568b5668d184fb4a2f20e78028a44aa",
-  "notes": "ZH Global Suite v1.0.6",
+  "version": "1.0.7",
+  "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.0.7/ZHGlobalSuite_Setup_v1.0.7.exe",
+  "sha256": "a7680fa77dffbb427e529d6f41a17cd1bab5a960d13de6a9caae997633421380",
+  "notes": "ZH Global Suite v1.0.7",
   "packages": {
     "controlbar": {
       "version": "1.0.0",
@@ -13,12 +13,12 @@
       "notes": "Control Bar custom presets package"
     },
     "exclusive_mod": {
-      "version": "1.0.6",
-      "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.0.6/Mod_Parade.enc",
-      "sha256": "8f13ce3e9a79b77ebe92a6b2236438d4c02acce98af64b5c79ade5c49118a196",
-      "size": 61076416,
+      "version": "1.0.7",
+      "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.0.7/Mod_Parade.enc",
+      "sha256": "d9a8bc9ace84ce9735b28de43981cc569cae47f54f54d807fb0b17b9105a3230",
+      "size": 61116624,
       "mandatoryForAll": false,
-      "notes": "Exclusive Parade & Formation mod package (v1.0.6 required update)"
+      "notes": "Exclusive Parade & Formation mod package (v1.0.7)"
     },
     "genpatcher": {
       "version": "1.0.0",
