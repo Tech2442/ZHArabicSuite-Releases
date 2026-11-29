@@ -1,8 +1,8 @@
 ﻿{
-  "version": "1.0.7",
-  "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.0.7/ZHGlobalSuite_Setup_v1.0.7.exe",
-  "sha256": "a7680fa77dffbb427e529d6f41a17cd1bab5a960d13de6a9caae997633421380",
-  "notes": "ZH Global Suite v1.0.7",
+  "version": "1.1.0",
+  "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.1.0/ZHGlobalSuite_Setup_v1.1.0.exe",
+  "sha256": "30aced71cbdcec637ad2a8ab10cb2d3499a785d01b55c13d57a67578e2596c77",
+  "notes": "ZH Global Suite v1.1.0 (Windows 10 / 11)",
   "packages": {
     "controlbar": {
       "version": "1.0.0",
@@ -12,21 +12,13 @@
       "mandatoryForAll": false,
       "notes": "Control Bar custom presets package"
     },
-    "exclusive_mod": {
-      "version": "1.0.7",
-      "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.0.7/Mod_Parade.enc",
-      "sha256": "d9a8bc9ace84ce9735b28de43981cc569cae47f54f54d807fb0b17b9105a3230",
-      "size": 61116624,
-      "mandatoryForAll": false,
-      "notes": "Exclusive Parade & Formation mod package (v1.0.7)"
-    },
     "genpatcher": {
       "version": "1.0.0",
       "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.0.5/GenPatcherPack.enc",
       "sha256": "2a1f0d36b70b92e7b0c53e7b53c2ca0ebac55288b22ce803f8d25a799e9e7148",
       "size": 296355168,
       "mandatoryForAll": false,
-      "notes": "GenPatcher 2.15 fixes and tools package"
+      "notes": "Fixes Pack runtimes, fixes and tools package"
     }
   }
 }
