@@ -1,8 +1,8 @@
 ﻿{
-  "version": "1.1.1",
-  "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.1.1/ZHGlobalSuite_Setup_v1.1.1.exe",
-  "sha256": "54e7dde308648536c61003b4f33a904ec7fa559e18c3687a25b1b05badad63d6",
-  "notes": "ZH Global Suite v1.1.1 (Mandatory Update)\n• Simultaneous Multi-Mod support & Fixes Pack multi-language / Control Bar fixes\n• Zero Hour 1.04 settings (GenTool toggle, Unlimited Camera, Bar fix) & built-in AutoHotkey\n• Faster, smoother interface & 92.7 MB compact installer",
+  "version": "1.1.2",
+  "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.1.2/ZHGlobalSuite_Setup_v1.1.2.exe",
+  "sha256": "5a8cfdb81e71ec7947854c46313039d08027d11ce20148c860e6e2da90bbded3",
+  "notes": "ZH Global Suite v1.1.2 (Mandatory Update)\n• Fixed Mod Launch Conflicts: Automatically isolates clashing !Hotkeys & LAN Lobby overlays while playing Mods and restores them cleanly on Vanilla.\n• Full Control Bar Compatibility with Mods: Keeps Customizer & Fixes Pack Control Bars working with Mods with top-priority loading order and automatic support for mod-added Generals.\n• Live Unlimited Camera Zoom (1.04): Smooth unlimited mouse-wheel camera zoom in/out via live memory control without copying GameData.ini.",
   "packages": {
     "controlbar": {
       "version": "1.0.0",
