@@ -1,8 +1,8 @@
 ﻿{
-  "version": "1.1.0",
-  "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.1.0/ZHGlobalSuite_Setup_v1.1.0.exe",
-  "sha256": "30aced71cbdcec637ad2a8ab10cb2d3499a785d01b55c13d57a67578e2596c77",
-  "notes": "ZH Global Suite v1.1.0 (Windows 10 / 11)",
+  "version": "1.1.1",
+  "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.1.1/ZHGlobalSuite_Setup_v1.1.1.exe",
+  "sha256": "54e7dde308648536c61003b4f33a904ec7fa559e18c3687a25b1b05badad63d6",
+  "notes": "ZH Global Suite v1.1.1 (Mandatory Update)\n• Simultaneous Multi-Mod support & Fixes Pack multi-language / Control Bar fixes\n• Zero Hour 1.04 settings (GenTool toggle, Unlimited Camera, Bar fix) & built-in AutoHotkey\n• Faster, smoother interface & 92.7 MB compact installer",
   "packages": {
     "controlbar": {
       "version": "1.0.0",
