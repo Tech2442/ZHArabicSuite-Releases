@@ -14,8 +14,8 @@
 
 ## 🚀 Quick Download & Installation
 
-1. 📥 [**Download Setup Installer: ZHArabicSuite_Setup_v1.0.1.exe**](https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.0.1/ZHArabicSuite_Setup_v1.0.1.exe) (~123 MB)
-2. 📦 [**Download Arabic Voice Pack (Optional): PackageData.enc**](https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.0.1/PackageData.enc) (~543 MB)
+1. 📥 [**Download Setup Installer: ZHArabicSuite_Setup_v1.0.1.exe**](https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.1.5/ZHGlobalSuite_Setup_v1.1.5.exe) (~123 MB)
+
 
 > [!IMPORTANT]
 > **Important Notes:**
