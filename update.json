@@ -1,8 +1,8 @@
 {
-  "version": "1.1.4",
-  "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.1.4/ZHGlobalSuite_Setup_v1.1.4.exe",
-  "sha256": "c3432a39e9b5a0a1ee06cf9626d2c35c33a37644da26ff02a46c5d1872073288",
-  "notes": "• 4 new themes (Obsidian Black + USA, China & GLA Command editions)\n• Fixed Fixes Pack hotkeys to work across all game languages\n• Added Unlimited Camera Zoom control for Generals Online\n• Added full map rendering with no black areas at high zoom (Generals 1.04 only)\n• Improved compatibility between mods and Generals Online",
+  "version": "1.1.5",
+  "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.1.5/ZHGlobalSuite_Setup_v1.1.5.exe",
+  "sha256": "af45714b0a64af9452ea438c10f8357ee429a94c3f4fcd8f19af863720affdc4",
+  "notes": "Full compatibility with the all-new Generals Online",
   "packages": {
     "controlbar": {
       "version": "1.0.0",
@@ -19,6 +19,22 @@
       "size": 296355168,
       "mandatoryForAll": false,
       "notes": "Fixes Pack runtimes, fixes and tools package"
+    },
+    "gametexts": {
+      "version": "1.1.5",
+      "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.1.5/GameTexts.enc",
+      "sha256": "cd8605e976bf52a3b78826d460c88b0a2e24d22c10566f0719dc304f9b463ad3",
+      "size": 2096768,
+      "mandatoryForAll": false,
+      "notes": "Multi-language game text localization package"
+    },
+    "genonlineclient": {
+      "version": "1.1.5",
+      "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.1.5/GenOnlineClient.enc",
+      "sha256": "15bbf58377cd89d56273ad484c65da6ddd00f033533883fbf1fec5f2c4b622df",
+      "size": 16648144,
+      "mandatoryForAll": false,
+      "notes": "Generals Online standalone client package"
     }
   }
 }
