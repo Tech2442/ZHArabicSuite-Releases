@@ -1,8 +1,8 @@
 {
-  "version": "1.1.5",
-  "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.1.5/ZHGlobalSuite_Setup_v1.1.5.exe",
-  "sha256": "af45714b0a64af9452ea438c10f8357ee429a94c3f4fcd8f19af863720affdc4",
-  "notes": "Full compatibility with the all-new Generals Online",
+  "version": "1.1.6",
+  "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.1.6/ZHGlobalSuite_Setup_v1.1.6.exe",
+  "sha256": "a0adf87712f028c128da46b7259b891346f852c972972ac55ffc002f0276a918",
+  "notes": "Smart Chat (5 styles + 3D emojis), In-Match & Lobby direct chat fixes, Generals Online & 1.04 compatibility, and UI enhancements",
   "packages": {
     "controlbar": {
       "version": "1.0.0",
@@ -21,10 +21,10 @@
       "notes": "Fixes Pack runtimes, fixes and tools package"
     },
     "gametexts": {
-      "version": "1.1.5",
-      "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.1.5/GameTexts.enc",
-      "sha256": "cd8605e976bf52a3b78826d460c88b0a2e24d22c10566f0719dc304f9b463ad3",
-      "size": 2096768,
+      "version": "1.1.6",
+      "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.1.6/GameTexts.enc",
+      "sha256": "591fe0b919d0f7026cbf19bee7b54a9e7e02a00942b81df80efc95ba246daa6d",
+      "size": 3082496,
       "mandatoryForAll": false,
       "notes": "Multi-language game text localization package"
     },
