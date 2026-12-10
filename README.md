@@ -1,4 +1,4 @@
-# 🎖️ ZH Arabic Suite — Advanced Alternative Launcher for Generals Online
+#  ZH Arabic Suite — Advanced Alternative Launcher for Generals Online
 
 [![Latest Release](https://img.shields.io/github/v/release/Tech2442/ZHArabicSuite-Releases?color=00FF66&label=Latest%20Version&style=for-the-badge)](https://github.com/Tech2442/ZHArabicSuite-Releases/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-blue?style=for-the-badge)](https://github.com/Tech2442/ZHArabicSuite-Releases/releases/latest)
@@ -12,9 +12,9 @@
 
 ---
 
-## 🚀 Quick Download & Installation
+##  Quick Download & Installation
 
-1. 📥 [**Download Setup Installer: ZHArabicSuite_Setup_v1.1.5.exe**](https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.1.5/ZHGlobalSuite_Setup_v1.1.5.exe) 
+1.  [**Download Setup Installer: ZHArabicSuite_Setup_v1.1.5.exe**](https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.1.5/ZHGlobalSuite_Setup_v1.1.5.exe) 
 
 
 > [!IMPORTANT]
@@ -24,7 +24,7 @@
 
 ---
 
-## 🌟 Key Specifications & Features
+##  Key Specifications & Features
 
 * **Complete Alternative Launcher for Generals Online:**
   * Directly replaces the default **Generals Online** launcher while maintaining 100% compatibility with Generals Online servers, live player statistics, lobbies, and **Command & Conquer: Generals – Zero Hour**.
@@ -46,6 +46,6 @@
 
 ---
 
-## 📞 Community & Official Channels
-- 📺 **Official YouTube Channel:** [Tech2442 on YouTube](https://www.youtube.com/tech2442)
-- ✈️ **Official Telegram Channel:** [Tech2442 on Telegram](https://t.me/+F5ezKUYFAARjNmNk)
+##  Community & Official Channels
+**Official YouTube Channel:** [Tech2442 on YouTube](https://www.youtube.com/tech2442)
+
