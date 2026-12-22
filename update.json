@@ -1,40 +1,40 @@
 {
-    "version": "1.4.1",
-    "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.4.1/ZHGlobalSuite_Setup_v1.4.1.exe",
-    "sha256": "df5a042f5452a74f131c3ff5da6d5c11345a510ec1abd2c0ce1144dce923243d",
-    "notes": "Fixed control bar disappearing when pressing the down arrow, added a lightweight GenTool alternative with the same features, new control bars, and new themes.",
-    "packages": {
-        "controlbar": {
-            "version": "1.4.1",
-            "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.4.1/ControlBars.enc",
-            "sha256": "2655c555eb4c0d879ccee12393ceaf4f2798f0d24ccd7879b8e3246333a09ece",
-            "size": 87430989,
-            "mandatoryForAll": false,
-            "notes": "Control Bar presets package (17 bars): 13 previous bars + 4 Signature bars (Ember Sultan, Frost Titan, Crimson Dragon, Amethyst Storm)"
-        },
-        "genpatcher": {
-            "version": "1.0.0",
-            "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.0.5/GenPatcherPack.enc",
-            "sha256": "2a1f0d36b70b92e7b0c53e7b53c2ca0ebac55288b22ce803f8d25a799e9e7148",
-            "size": 296355168,
-            "mandatoryForAll": false,
-            "notes": "Fixes Pack runtimes, fixes and tools package"
-        },
-        "gametexts": {
-            "version": "1.1.6",
-            "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.1.6/GameTexts.enc",
-            "sha256": "591fe0b919d0f7026cbf19bee7b54a9e7e02a00942b81df80efc95ba246daa6d",
-            "size": 3082496,
-            "mandatoryForAll": false,
-            "notes": "Multi-language game text localization package"
-        },
-        "genonlineclient": {
-            "version": "1.1.5",
-            "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.1.5/GenOnlineClient.enc",
-            "sha256": "15bbf58377cd89d56273ad484c65da6ddd00f033533883fbf1fec5f2c4b622df",
-            "size": 16648144,
-            "mandatoryForAll": false,
-            "notes": "Generals Online standalone client package"
-        }
+  "version": "1.1.6",
+  "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.1.6/ZHGlobalSuite_Setup_v1.1.6.exe",
+  "sha256": "a0adf87712f028c128da46b7259b891346f852c972972ac55ffc002f0276a918",
+  "notes": "Smart Chat (5 styles + 3D emojis), In-Match & Lobby direct chat fixes, Generals Online & 1.04 compatibility, and UI enhancements",
+  "packages": {
+    "controlbar": {
+      "version": "1.0.0",
+      "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.0.5/ControlBars.enc",
+      "sha256": "b778a92b3ca74792dae85eaf0c88ae8b016e4d4aea564d0593c9141722aab927",
+      "size": 80092177,
+      "mandatoryForAll": false,
+      "notes": "Control Bar custom presets package"
+    },
+    "genpatcher": {
+      "version": "1.0.0",
+      "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.0.5/GenPatcherPack.enc",
+      "sha256": "2a1f0d36b70b92e7b0c53e7b53c2ca0ebac55288b22ce803f8d25a799e9e7148",
+      "size": 296355168,
+      "mandatoryForAll": false,
+      "notes": "Fixes Pack runtimes, fixes and tools package"
+    },
+    "gametexts": {
+      "version": "1.1.6",
+      "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.1.6/GameTexts.enc",
+      "sha256": "591fe0b919d0f7026cbf19bee7b54a9e7e02a00942b81df80efc95ba246daa6d",
+      "size": 3082496,
+      "mandatoryForAll": false,
+      "notes": "Multi-language game text localization package"
+    },
+    "genonlineclient": {
+      "version": "1.1.5",
+      "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.1.5/GenOnlineClient.enc",
+      "sha256": "15bbf58377cd89d56273ad484c65da6ddd00f033533883fbf1fec5f2c4b622df",
+      "size": 16648144,
+      "mandatoryForAll": false,
+      "notes": "Generals Online standalone client package"
     }
+  }
 }
