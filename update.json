@@ -1,8 +1,8 @@
 {
-    "version": "1.4.9",
-    "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.4.9/ZHGlobalSuite_Setup_v1.4.9.exe",
-    "sha256": "c7463fcfb33caa8cc672c3863fdf89b7f6f7ac8f22c6f0057af962f4554c0b4a",
-    "notes": "- Easy switching between Anti-Cheat protection systems\n- Exclusive Pilot Assist mod",
+    "version": "1.5.0",
+    "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.5.0/ZHGlobalSuite_Setup_v1.5.0.exe",
+    "sha256": "0ed29c7c5ef075743537ae8420e3d8ad8d8196b8db256b15ab974ef3ee8caf14",
+    "notes": "1- Added unlimited zoom for Generals Online (Mods and Offline only)\n2- Added display formations in the Pilot Assist mod",
     "packages": {
         "controlbar": {
             "version": "1.0.0",
