@@ -2,7 +2,7 @@
     "version": "1.4.8",
     "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.4.8/ZHGlobalSuite_Setup_v1.4.8.exe",
     "sha256": "593576e7edc0905fd280800a415551822ad02f5686aa805bfff4c8f4ca67fef4",
-    "notes": "Compact v1.4.8 release (94.34 MB): restored core protections (RuntimeIntegrityService, SecurityLockService), built-in Pro Pilot Assist (PilotAssist 0.1) mod with usage guide dialog, blinking launch button, and Play-button guard, restored Anti-Cheat Protection System selector, and removed HD Textures control bar preset.",
+    "notes": "- Easy switching between Anti-Cheat protection systems\n- Exclusive Pilot Assist mod",
     "packages": {
         "controlbar": {
             "version": "1.0.0",
