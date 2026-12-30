@@ -1,8 +1,8 @@
 {
-    "version": "1.5.0",
-    "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.5.0/ZHGlobalSuite_Setup_v1.5.0.exe",
-    "sha256": "0ed29c7c5ef075743537ae8420e3d8ad8d8196b8db256b15ab974ef3ee8caf14",
-    "notes": "1- Added unlimited zoom for Generals Online (Mods and Offline only)\n2- Added display formations in the Pilot Assist mod",
+    "version": "1.5.1",
+    "url": "https://github.com/Tech2442/ZHArabicSuite-Releases/releases/download/v1.5.1/ZHGlobalSuite_Setup_v1.5.1.exe",
+    "sha256": "6c97781ce01724a18cb9bbd5ffdda2fab0ce89c72cfd4ce5f496f59e61196552",
+    "notes": "- Added the Military Formation mod alongside Pilot Assist",
     "packages": {
         "controlbar": {
             "version": "1.0.0",
